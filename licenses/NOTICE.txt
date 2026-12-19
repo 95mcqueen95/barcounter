@@ -1,0 +1,10 @@
+Пересчёт 1.0-test
+Vosk API & vosk-model-small-ru-0.22, Alpha Cephei Inc., Apache-2.0
+https://alphacephei.com/vosk/models
+https://github.com/alphacep/vosk-api
+Kaldi, see https://kaldi-asr.org/ (Apache-2.0)
+JNA, Timothy Wall and contributors, distributed here under Apache-2.0
+https://github.com/java-native-access/jna
+Kotlin, JetBrains and contributors, Apache-2.0
+AndroidX, Compose, Room and Material Components, The Android Open Source Project, Apache-2.0
+The Apache License is included in assets/Apache-2.0.txt.
