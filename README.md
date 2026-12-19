@@ -4,8 +4,8 @@
 
 ## Скачать тестовую версию 1.0
 
-- **[⬇ Скачать ZIP с установщиком (62,9 МБ)](https://github.com/95mcqueen95/barcounter/releases/download/v1.0-test/BarCount-Android14.zip)**
-- [Скачать APK без архива (97,4 МБ)](https://github.com/95mcqueen95/barcounter/releases/download/v1.0-test/BarCount.apk)
+- **[⬇ Скачать ZIP с установщиком (62,9 МБ)](https://github.com/95mcqueen95/barcounter/raw/refs/heads/main/BarCount-Android14.zip)**
+- [Скачать APK без архива (97,4 МБ)](https://github.com/95mcqueen95/barcounter/raw/refs/heads/main/BarCount.apk)
 
 Достаточно одного файла. Если выбрали ZIP, распакуйте его и откройте `BarCount.apk` на телефоне. Сборка подписана тестовым ключом Android Debug. [Контрольные суммы SHA-256](SHA256SUMS.txt).
 
